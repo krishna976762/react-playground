@@ -1,24 +1,23 @@
-import logo from './logo.svg';
 import './App.css';
+import Debounce from './debounce/Debounce';
+import StarRating from './rating/StarRating';
+import {Index} from './redux/index'
+import ThrottleSearch from './throttle/ThrottleSearch';
+import SocketClient from './websocket/Websocket';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <>
+    <div className="App"> 
+        Welcome To React js Low Level Design 
+        {/* <Index/> */}
+        {/* <SocketClient/> */}
+        {/* <StarRating/> */}
+        {/* <Debounce/> */}
+        <ThrottleSearch/>
     </div>
+
+    </>
   );
 }
 
